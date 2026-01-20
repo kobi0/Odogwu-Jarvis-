@@ -1,0 +1,8 @@
+{
+  "name": "Odogwu Jarvis",
+  "description": "A futuristic Jarvis-style voice assistant with a Nigerian Pidgin personality, powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
